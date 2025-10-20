@@ -561,8 +561,8 @@ def generate_and_display_card(
 # Main App Layout
 # ==================================
 
-st.title("🪔 Diwali Boys Fortune Card Generator 🔥")
-st.markdown("### *Teri Kismat Ka Khulasa - Chichora Style!* 😎")
+st.title("🪔 Happy diwali londo  🔥")
+st.markdown("### *Teri Kismat Ka Khulasa - by rohit Fortune cards!* 😎")
 
 # Disclaimer
 with st.expander("⚠️ Disclaimer (Padh Le Bhai!)"):
