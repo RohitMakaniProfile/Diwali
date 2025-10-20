@@ -92,24 +92,24 @@ GIRL_NAMES = [
 # Roast templates by persona (adult humor, chichora style)
 ROAST_TEMPLATES = {
     'sanskari': [
-        "{name} ji, Diwali par aapki tarah sanskari ladki milegi - par bas sapno mein! Subah uthoge toh wahi akela bistar. 😂",
-        "Bhai, {name} jaisi bholi ladki chahiye? Pehle apni profile pic mein selfie stick chhupa ke dekh! Real life mein chance zero hai. 🔥",
+        "{name} ji, Diwali par aapki tarah sanskari ladki milegi - par bas sapno mein! Subah uthoge toh wahi akela bistar. 😂 or gili pant",
+        "Bhai, {name} jaisi bholi ladki chahiye? Pehle apni profile pic mein shakal dekh! Real life mein chance zero hai. 🔥",
         "Ma Laxmi ki kripa se {name} jaisi patni milegi... par ek chhoti si condition - agla janam! Is janam mein toh swipe left hi milega. 😆"
     ],
     'modern': [
-        "{name} jaisi modern bandi chahiye? Bro, pehle apne fashion sense ko 2000 se 2025 mein la! Abhi toh tu friend zone ka Raja hai. 👑",
-        "Sapne mein {name} aayegi, par reality mein teri mummy hi shaadi fix karegi kisi Sharma ji ki beti se! 😅",
-        "Arre {name} type ki ladki toh Insta par follow bhi nahi karti... tu DM kya bhejega, 'Hi' bhi seen par chhod degi! 💀"
+        "{name} jaisi modern bandi chahiye? Bro, pehle kacho ko to bdl liya krr! Abhi toh tu lnd jaisi shaka ka h. 👑",
+        "Sapne mein {name} aayegi, par reality mein teri mummy hi shaadi fix karegi kisi Sharma ji ki beta se! 😅",
+        "Arre {name} type ki ladki toh Insta par follow bhi nahi karti... tu DM kya bhejega, 'Hi' bhi seen par chhod degi! or gaand pr laat nhi degi 💀"
     ],
     'club': [
-        "Bhai tu {name} ke saath club jaane ki soch raha hai? Teri entry bouncer pe hi rok dega - dress code bola hai, lungi nahi! 🤣",
+        "Bhai tu {name} ke saath club jaane ki soch raha hai? Teri entry bouncer pe hi rok dega - or vo hi tra sath one night stand krega! 🤣",
         "{name} jaisi party animal chahiye? Beta pehle apni neend ka time 9 baje se 2 baje kar! Club mein so jayega kya? 😂",
-        "Tu aur {name} club mein? Bhai tere dance moves dekh ke toh DJ hi music band kar dega! #BeherupiyaVibes 🕺"
+        "Tu aur {name} club mein? Bhai tere dance moves dekh ke toh DJ hi music band kar dega! or tri gaand pr laat maarkr tujhe bhr nikalega #BeherupiyaVibes 🕺"
     ],
     'pallu': [
-        "{name} ki pallu se pyaar ho gaya? Shaadi mein tu mandap ke niche nahi, baraat mein ghoda bhi nahi - tu toh camera man banega! 📸",
-        "Traditional {name} chahiye? Bhai pehle WhatsApp status pe gym photos dalna band kar, woh toh ghar ka khana khilayegi! 🍛",
-        "Pallu waali {name} milegi, par tere liye pallu nahi - pallu ke peeche chhupne ka intezaam karegi! 😆"
+        "{name} ki pallu se pyaar ho gaya? Shaadi mein tu mandap ke niche nahi, baraat mein ghoda bhi nahi - tu toh uske dulhe ka ghoda bnega! 📸",
+        "Traditional {name} chahiye? Bhai pehle WhatsApp status pe apni lnd jaisi shkl to dkh, aisa lg rha h muh me muth bhr rkhi h! 🍛",
+        "Pallu waali {name} milegi, par tere liye pallu nahi - pallu ke neeche chhupne ka intezaam karegi! 😆"
     ]
 }
 
