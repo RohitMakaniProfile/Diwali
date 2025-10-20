@@ -1,0 +1,22 @@
+# Python Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Secret Files (API Keys, etc.)
+# BOHOT ZAROORI: Isse aapki API keys safe rehti hain
+.env
+*.env
+
+# IDE Configuration (PyCharm, VSCode)
+.idea/
+.vscode/
+
+# Operating System Junk Files
+.DS_Store
+Thumbs.db
